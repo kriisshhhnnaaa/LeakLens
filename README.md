@@ -1,3 +1,5 @@
+![LeakLens banner](docs/portfolio/banner.svg)
+
 # LeakLens
 
 **Inspect before you expose.**
@@ -198,3 +200,13 @@ node tests.js
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+## Visual identity
+Forensic navy, cyan accents, monospace details and clear severity hierarchy.
+
+![Concept workflow](docs/portfolio/workflow.svg)
+
+![Color palette](docs/portfolio/palette.svg)
+
+[Art direction](docs/portfolio/ART-DIRECTION.md). Illustrations are concept artwork, not screenshots. Existing documentation is preserved; no new functional tests performed.
